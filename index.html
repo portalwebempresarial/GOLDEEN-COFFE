@@ -1,1 +1,1046 @@
 
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLDEN COFFEE EXPO S.A.S. | Exportadores de Café Verde de Colombia</title>
+    <meta name="description" content="Exportamos el mejor café verde de Colombia al mundo desde Bogotá. Compra directa a caficultores en Huila, Cauca, Antioquia y Nariño, sin intermediarios.">
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuración de Tailwind con identidad de marca -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            950: '#07130B',
+                            900: '#0D2114',
+                            800: '#132A1B',
+                            700: '#1B3B26',
+                        },
+                        espresso: {
+                            900: '#140B06',
+                            800: '#1E120A',
+                            700: '#2E1C10',
+                        },
+                        gold: {
+                            300: '#F3DC8B',
+                            400: '#E5C158',
+                            500: '#D4AF37',
+                            600: '#B59124',
+                        },
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F7F3E8',
+                            200: '#EAE2CE',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gold-gradient': 'linear-gradient(135deg, #F3DC8B 0%, #D4AF37 50%, #B59124 100%)',
+                        'forest-radial': 'radial-gradient(circle at top right, #1B3B26 0%, #0D2114 55%, #07130B 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados para texturas, brillos metálicos y animaciones suaves */
+        body {
+            background-color: #0D2114;
+            color: #FDFBF7;
+            overflow-x: hidden;
+        }
+
+        .text-gold-metallic {
+            background: linear-gradient(135deg, #F3DC8B 0%, #E5C158 45%, #B59124 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #B59124 100%);
+            color: #0D2114;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(212, 175, 55, 0.45);
+            filter: brightness(1.06);
+        }
+
+        .glass-card {
+            background: rgba(19, 42, 27, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+        }
+
+        .glass-card-dark {
+            background: rgba(20, 11, 6, 0.72);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+        }
+
+        /* Animación de pulso suave para WhatsApp flotante */
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            50% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+        }
+        .wa-pulse {
+            animation: pulse-gold 2.5s infinite;
+        }
+
+        /* Personalización de inputs y selects */
+        .custom-input {
+            background-color: rgba(7, 19, 11, 0.75);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            color: #FDFBF7;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .custom-input:focus {
+            outline: none;
+            border-color: #E5C158;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+        }
+        .custom-input::placeholder {
+            color: rgba(253, 251, 247, 0.42);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-forest-950">
+
+    <!-- ==================== 1. NAVBAR FIJO Y TRANSLÚCIDO ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-forest-950/85 backdrop-blur-md border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo Tipográfico + Grano de Café Dorado -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full bg-gold-gradient flex items-center justify-center shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform">
+                        <!-- SVG Grano de Café Dorado -->
+                        <svg class="w-6 h-6 text-forest-950" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 3C9.5 3 5 8.8 5 16s4.5 13 11 13 11-5.8 11-13S22.5 3 16 3zm-1.2 22.8C10.5 24.8 8 20.8 8 16c0-4.4 2.1-8.2 5.9-9.5-1.4 3.3-1.2 6.8.5 9.7 1.6 2.8 1.8 6.2.4 9.6zm3.3.1c1.4-3.3 1.2-6.8-.5-9.7-1.6-2.8-1.8-6.2-.4-9.6 4.3 1 6.8 5 6.8 9.8 0 4.4-2.1 8.2-5.9 9.5z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif font-bold text-lg sm:text-xl tracking-wider text-gold-400 leading-none">GOLDEN COFFEE</span>
+                        <span class="text-[10px] sm:text-xs tracking-[0.28em] text-cream-100/80 font-medium mt-1">EXPO S.A.S.</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de Navegación Desktop -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-cream-100/85">
+                    <a href="#nosotros" class="hover:text-gold-400 transition-colors">Nosotros</a>
+                    <a href="#perfiles" class="hover:text-gold-400 transition-colors">Caficultores</a>
+                    <a href="#perfiles" class="hover:text-gold-400 transition-colors">Compradores</a>
+                    <a href="#catalogo" class="hover:text-gold-400 transition-colors">Variedades y Procesos</a>
+                    <a href="#conectar" class="hover:text-gold-400 transition-colors">Registro Rápido</a>
+                </nav>
+
+                <!-- Botón CTA Dorado Desktop & Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/573222906343?text=Hola%20GOLDEN%20COFFEE%20EXPO%20S.A.S.%20%E2%98%95%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-gold px-4 sm:px-5 py-2.5 rounded-full font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-md">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">WhatsApp Directo</span>
+                        <span class="sm:hidden">WhatsApp</span>
+                    </a>
+                    
+                    <!-- Botón Menú Móvil -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-gold-400 hover:bg-forest-800 transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-forest-950/98 border-b border-gold-500/20 px-4 pt-3 pb-6 space-y-3">
+            <a href="#nosotros" class="block py-2 text-cream-100 hover:text-gold-400 font-medium border-b border-forest-800">Nosotros</a>
+            <a href="#perfiles" class="block py-2 text-cream-100 hover:text-gold-400 font-medium border-b border-forest-800">Para Caficultores</a>
+            <a href="#perfiles" class="block py-2 text-cream-100 hover:text-gold-400 font-medium border-b border-forest-800">Para Compradores</a>
+            <a href="#catalogo" class="block py-2 text-cream-100 hover:text-gold-400 font-medium border-b border-forest-800">Variedades y Procesos</a>
+            <a href="#conectar" class="block py-2 text-gold-400 font-semibold">Conectar por WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="nosotros" class="relative min-h-screen flex items-center pt-28 pb-20 lg:pt-32 lg:pb-24 bg-forest-radial overflow-hidden">
+        
+        <!-- Decoración Vectorial de Fondo: Hojas de café doradas y brillos -->
+        <div class="absolute top-20 right-[-80px] w-[420px] h-[420px] bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-[-100px] left-[-100px] w-[380px] h-[380px] bg-forest-700/30 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <!-- Ilustración SVG de Rama y Hojas de Café Estilizadas en Dorado -->
+        <svg class="absolute bottom-0 right-0 w-72 sm:w-96 lg:w-[480px] opacity-20 pointer-events-none text-gold-400" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M380 390 C310 310, 240 230, 120 150" stroke-linecap="round"/>
+            <path d="M270 270 C290 210, 340 180, 385 185 C365 235, 320 265, 270 270 Z"/>
+            <path d="M270 270 C315 235, 355 205, 385 185" stroke-dasharray="3 3"/>
+            <path d="M210 215 C160 225, 115 260, 100 305 C150 300, 195 265, 210 215 Z"/>
+            <path d="M170 185 C185 130, 230 95, 275 95 C260 145, 215 175, 170 185 Z"/>
+            <circle cx="245" cy="255" r="10" fill="currentColor" fill-opacity="0.3"/>
+            <circle cx="230" cy="272" r="8" fill="currentColor" fill-opacity="0.3"/>
+        </svg>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Columna Izquierda: Propuesta de Valor -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-800/90 border border-gold-500/30 text-gold-300 text-xs sm:text-sm font-medium tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                        Exportadores de Café Verde Colombiano • Sede Bogotá
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] text-cream-50">
+                        Tu café puede llegar a <span class="italic text-gold-metallic">nuevos mercados</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg lg:text-xl text-cream-100/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Exportamos el mejor café verde de Colombia al mundo. Conectamos directamente la producción de nuestros caficultores en <strong class="text-gold-300 font-semibold">Huila, Cauca, Antioquia y Nariño</strong> con compradores mayoristas nacionales e internacionales, <span class="underline decoration-gold-500/60 underline-offset-4">sin intermediarios</span>.
+                    </p>
+
+                    <!-- Botones Principales de Acción (CTA) -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <!-- CTA 1: Caficultor -->
+                        <a href="#conectar" onclick="selectTab('caficultor')"
+                           class="w-full sm:w-auto btn-gold px-7 py-4 rounded-xl font-bold text-base flex items-center justify-center gap-2.5 shadow-xl">
+                            <i data-lucide="sprout" class="w-5 h-5"></i>
+                            <span>Soy Caficultor: Vender mi café</span>
+                        </a>
+
+                        <!-- CTA 2: Comprador -->
+                        <a href="#conectar" onclick="selectTab('comprador')"
+                           class="w-full sm:w-auto px-7 py-4 rounded-xl font-semibold text-base text-gold-300 border-2 border-gold-500/70 hover:bg-gold-500/15 hover:border-gold-400 transition-all flex items-center justify-center gap-2.5">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                            <span>Soy Comprador: Precios y Muestras</span>
+                        </a>
+                    </div>
+
+                    <!-- Insignias de Confianza -->
+                    <div class="pt-6 border-t border-gold-500/20 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+                        <div class="flex items-center gap-3 bg-forest-950/50 p-3 rounded-xl border border-gold-500/15">
+                            <div class="w-9 h-9 rounded-lg bg-gold-500/15 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-cream-100/60">Operación Central</p>
+                                <p class="text-sm font-semibold text-cream-50">Sede en Bogotá</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 bg-forest-950/50 p-3 rounded-xl border border-gold-500/15">
+                            <div class="w-9 h-9 rounded-lg bg-gold-500/15 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="handshake" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-cream-100/60">Comercio Justo</p>
+                                <p class="text-sm font-semibold text-cream-50">Sin intermediarios</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 bg-forest-950/50 p-3 rounded-xl border border-gold-500/15">
+                            <div class="w-9 h-9 rounded-lg bg-gold-500/15 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="trending-up" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-cream-100/60">Valor al Productor</p>
+                                <p class="text-sm font-semibold text-cream-50">Sobre precio de mercado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Visual Premium de Marca + Mapa Estilizado de Colombia -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden border border-gold-500/35 shadow-2xl shadow-black/60 bg-espresso-900">
+                        <!-- Imagen de alta calidad de cerezas de café con fallback -->
+                        <div class="relative h-72 sm:h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80" 
+                                 onerror="this.src='https://placehold.co/800x600/132A1B/D4AF37?text=GOLDEN+COFFEE+EXPO+S.A.S.'"
+                                 alt="Cerezas maduras de café colombiano de exportación" 
+                                 class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-espresso-900 via-espresso-900/40 to-transparent"></div>
+                            
+                            <!-- Badge Flotante sobre imagen -->
+                            <div class="absolute top-4 left-4 bg-forest-950/85 backdrop-blur-md border border-gold-500/40 px-3.5 py-1.5 rounded-full flex items-center gap-2">
+                                <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
+                                <span class="text-xs font-semibold text-gold-300 tracking-wide">Calidad de Exportación</span>
+                            </div>
+                        </div>
+
+                        <!-- Contenido inferior de la tarjeta Hero -->
+                        <div class="p-6 sm:p-8 relative">
+                            <div class="flex items-start justify-between gap-4">
+                                <div>
+                                    <span class="inline-block px-3 py-1 rounded-full bg-gold-gradient text-forest-950 font-bold text-xs uppercase tracking-wider mb-3">
+                                        Invierte y exporta café
+                                    </span>
+                                    <h2 class="font-serif text-2xl font-bold text-cream-50 mb-2">
+                                        Del cafetal colombiano al mundo
+                                    </h2>
+                                    <p class="text-sm text-cream-100/75 leading-relaxed">
+                                        Integramos fincas productoras con redes de compra nacional e internacional, garantizando trazabilidad y rentabilidad.
+                                    </p>
+                                </div>
+                                
+                                <!-- Silueta SVG estilizada de Colombia en Dorado -->
+                                <div class="shrink-0 w-16 h-20 flex items-center justify-center opacity-90" title="Origen Colombia">
+                                    <svg viewBox="0 0 100 120" class="w-full h-full stroke-gold-400 fill-gold-500/10" stroke-width="2.2">
+                                        <path d="M48,8 L58,12 L62,22 L75,28 L82,42 L74,55 L86,65 L78,78 L66,82 L62,98 L50,112 L42,96 L32,88 L22,72 L18,56 L28,44 L34,26 L42,16 Z" stroke-linejoin="round"/>
+                                        <circle cx="48" cy="54" r="3.5" fill="#E5C158"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Línea directa WhatsApp -->
+                            <div class="mt-6 pt-5 border-t border-gold-500/20 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-9 h-9 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400">
+                                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <span class="block text-[11px] text-cream-100/60 uppercase tracking-wider">Línea Oficial WhatsApp</span>
+                                        <span class="font-bold text-gold-400 text-base tracking-wide">+57 322 290 6343</span>
+                                    </div>
+                                </div>
+                                <a href="https://wa.me/573222906343?text=Hola%20GOLDEN%20COFFEE%20EXPO%20S.A.S.%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." 
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="text-xs font-semibold text-cream-50 bg-forest-800 hover:bg-forest-700 border border-gold-500/30 px-3.5 py-2 rounded-lg transition-colors">
+                                    Chatear ahora →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. SECCIÓN DUAL DE VALOR ==================== -->
+    <section id="perfiles" class="py-20 lg:py-28 bg-espresso-900 relative border-t border-gold-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-400 font-semibold text-xs sm:text-sm uppercase tracking-[0.2em]">Alianzas Estratégicas</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50 mt-3 mb-4">
+                    Dos caminos, <span class="italic text-gold-400">un mismo origen</span>
+                </h2>
+                <p class="text-cream-100/75 text-base sm:text-lg">
+                    Creamos un puente transparente y rentable entre quienes cultivan con excelencia en las montañas de Colombia y quienes buscan café verde de especialidad en el mundo.
+                </p>
+            </div>
+
+            <!-- Grid Dual: Tarjeta Caficultores vs Tarjeta Compradores -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                
+                <!-- TARJETA A: PARA CAFICULTORES Y PRODUCTORES -->
+                <div class="glass-card rounded-3xl p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden group hover:border-gold-400/60 transition-all duration-300">
+                    <!-- Acento superior dorado -->
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gold-gradient"></div>
+                    
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <span class="px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                                Para Productores y Fincas
+                            </span>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-gradient text-forest-950 flex items-center justify-center shadow-lg">
+                                <i data-lucide="sprout" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50 mb-3">
+                            Buscamos agricultores de todo el país
+                        </h3>
+                        <p class="text-cream-100/80 text-sm sm:text-base mb-6 leading-relaxed">
+                            Valoramos el esfuerzo detrás de cada cosecha. Integramos tu café directamente a nuestras redes de exportación nacional e internacional.
+                        </p>
+
+                        <!-- Lista de Beneficios Caficultor -->
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Pago por encima del precio de mercado:</strong> Reconocemos la calidad física y en taza de tu lote.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Trato directo sin intermediarios:</strong> Negociación transparente y pago seguro.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Acompañamiento en calidad:</strong> Retroalimentación técnica para potenciar tus procesos (Lavado, Honey, Natural).</span>
+                            </li>
+                        </ul>
+
+                        <!-- Regiones Prioritarias -->
+                        <div class="bg-forest-950/70 rounded-2xl p-4 border border-gold-500/20 mb-8">
+                            <p class="text-xs text-gold-300 font-semibold uppercase tracking-wider mb-2">Acopio directo principal en:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-lg bg-forest-800 text-cream-50 text-xs font-medium border border-gold-500/20">📍 Huila</span>
+                                <span class="px-3 py-1 rounded-lg bg-forest-800 text-cream-50 text-xs font-medium border border-gold-500/20">📍 Cauca</span>
+                                <span class="px-3 py-1 rounded-lg bg-forest-800 text-cream-50 text-xs font-medium border border-gold-500/20">📍 Antioquia</span>
+                                <span class="px-3 py-1 rounded-lg bg-forest-800 text-cream-50 text-xs font-medium border border-gold-500/20">📍 Nariño</span>
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/10 text-gold-300 text-xs font-medium border border-gold-500/20">+ Todo Colombia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botón Acción Caficultor -->
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/573222906343?text=5" target="_blank" rel="noopener noreferrer"
+                           class="flex-1 btn-gold py-3.5 px-5 rounded-xl font-bold text-sm sm:text-base flex items-center justify-center gap-2 text-center">
+                            <i data-lucide="message-square" class="w-4 h-4"></i>
+                            <span>Registrar mi finca en WhatsApp</span>
+                        </a>
+                        <a href="#conectar" onclick="selectTab('caficultor')"
+                           class="py-3.5 px-4 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-sm font-semibold text-center transition-colors">
+                            Llenar ficha aquí
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TARJETA B: PARA COMPRADORES MAYORISTAS E IMPORTADORES -->
+                <div class="glass-card-dark rounded-3xl p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden group hover:border-gold-400/60 transition-all duration-300">
+                    <!-- Acento superior dorado -->
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gold-gradient"></div>
+
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <span class="px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                                Importadores, Tostadores e Inversionistas
+                            </span>
+                            <div class="w-12 h-12 rounded-2xl bg-forest-800 border border-gold-500/40 text-gold-400 flex items-center justify-center shadow-lg">
+                                <i data-lucide="ship" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50 mb-3">
+                            Invierte y abastece con café colombiano de origen
+                        </h3>
+                        <p class="text-cream-100/80 text-sm sm:text-base mb-6 leading-relaxed">
+                            Suministro confiable de café verde Excelso y microlotes exóticos con trazabilidad verificable desde finca hasta puerto de destino.
+                        </p>
+
+                        <!-- Lista de Beneficios Comprador -->
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Trazabilidad directa de finca:</strong> Conoce la altura, variedad, proceso y productor de cada lote.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Lotes regionales y microlotes especiales:</strong> Flexibilidad en volúmenes según tu demanda.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <span class="text-sm sm:text-base text-cream-100/90"><strong class="text-gold-300">Muestras para catación y logística integral:</strong> Despachos internacionales coordinados desde Bogotá.</span>
+                            </li>
+                        </ul>
+
+                        <!-- Modalidades comerciales -->
+                        <div class="bg-forest-950/70 rounded-2xl p-4 border border-gold-500/20 mb-8">
+                            <p class="text-xs text-gold-300 font-semibold uppercase tracking-wider mb-2">Modalidades de negociación:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-lg bg-espresso-800 text-cream-50 text-xs font-medium border border-gold-500/20">🚢 Exportación FOB / CIF</span>
+                                <span class="px-3 py-1 rounded-lg bg-espresso-800 text-cream-50 text-xs font-medium border border-gold-500/20">🏢 Ex-Works Bogotá</span>
+                                <span class="px-3 py-1 rounded-lg bg-espresso-800 text-cream-50 text-xs font-medium border border-gold-500/20">📦 Envío de Muestras</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones Acción Comprador -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <a href="https://wa.me/573222906343?text=Hola%20GOLDEN%20COFFEE%20EXPO%20S.A.S.%20%E2%98%95%2C%20soy%20comprador%20y%20me%20gustar%C3%ADa%20ver%20la%20lista%20de%20precios%20actualizada." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-gold py-3.5 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                            <span>Ver lista de precios</span>
+                        </a>
+                        <a href="https://wa.me/573222906343?text=Hola%20GOLDEN%20COFFEE%20EXPO%20S.A.S.%20%E2%98%95%2C%20me%20interesa%20pedir%20muestras%20de%20caf%C3%A9%20verde%20para%20cataci%C3%B3n." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="py-3.5 px-4 rounded-xl border-2 border-gold-500/70 text-gold-300 hover:bg-gold-500/15 font-bold text-sm flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="package" class="w-4 h-4"></i>
+                            <span>Pedir muestras</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. CATÁLOGO DE VARIEDADES, PROCESOS Y ORÍGENES ==================== -->
+    <section id="catalogo" class="py-20 lg:py-28 bg-forest-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Título -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-400 font-semibold text-xs sm:text-sm uppercase tracking-[0.2em]">Portafolio de Exportación</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50 mt-3 mb-4">
+                    Variedades, Procesos y <span class="italic text-gold-400">Orígenes</span>
+                </h2>
+                <p class="text-cream-100/75 text-base sm:text-lg">
+                    Seleccionamos granos cultivados en microclimas privilegiados de los Andes colombianos, por encima de los 1.750 m.s.n.m.
+                </p>
+            </div>
+
+            <!-- Subsección A: 4 Orígenes Clave -->
+            <div class="mb-16">
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-gold-300 mb-6 flex items-center gap-2.5">
+                    <i data-lucide="mountain" class="w-6 h-6 text-gold-400"></i>
+                    <span>Nuestros Orígenes Cafeteros</span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Huila -->
+                    <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="font-serif text-xl font-bold text-cream-50">Huila</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-500/20 text-gold-300">1.750 - 2.100m</span>
+                        </div>
+                        <p class="text-sm text-cream-100/75 leading-relaxed">
+                            Notas dulces a panela, caramelo y frutas cítricas con acidez brillante y cuerpo sedoso.
+                        </p>
+                    </div>
+
+                    <!-- Cauca -->
+                    <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="font-serif text-xl font-bold text-cream-50">Cauca</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-500/20 text-gold-300">1.750 - 2.050m</span>
+                        </div>
+                        <p class="text-sm text-cream-100/75 leading-relaxed">
+                            Mesetas volcánicas con perfiles florales, fragancia intensa y balance excepcional en taza.
+                        </p>
+                    </div>
+
+                    <!-- Antioquia -->
+                    <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="font-serif text-xl font-bold text-cream-50">Antioquia</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-500/20 text-gold-300">1.650 - 2.000m</span>
+                        </div>
+                        <p class="text-sm text-cream-100/75 leading-relaxed">
+                            Tradición cafetera con notas achocolatadas, nueces tostadas, caña dulce y cuerpo medio-alto.
+                        </p>
+                    </div>
+
+                    <!-- Nariño -->
+                    <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="font-serif text-xl font-bold text-cream-50">Nariño</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-500/20 text-gold-300">1.850 - 2.200m</span>
+                        </div>
+                        <p class="text-sm text-cream-100/75 leading-relaxed">
+                            Café de alta montaña con concentración de azúcares, acidez compleja y aroma exquisito.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subsección B: Variedades y Procesos en 2 Columnas -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Variedades (7 cols) -->
+                <div class="lg:col-span-7 glass-card-dark rounded-3xl p-7 sm:p-8">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-gold-300 mb-6 flex items-center gap-2.5">
+                        <i data-lucide="coffee" class="w-6 h-6 text-gold-400"></i>
+                        <span>Variedades Disponibles</span>
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-forest-950/70 border border-gold-500/20">
+                            <div class="flex items-center justify-between mb-1">
+                                <h4 class="font-bold text-cream-50">Bourbon Rosado</h4>
+                                <span class="text-[11px] text-gold-400 font-semibold">Exótico</span>
+                            </div>
+                            <p class="text-xs text-cream-100/70">Perfil floral complejo, notas a frutos rojos, durazno y dulzor prolongado.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-forest-950/70 border border-gold-500/20">
+                            <div class="flex items-center justify-between mb-1">
+                                <h4 class="font-bold text-cream-50">Geisha</h4>
+                                <span class="text-[11px] text-gold-400 font-semibold">Microlote</span>
+                            </div>
+                            <p class="text-xs text-cream-100/70">Aroma a jazmín, flor de azahar, bergamota y acidez delicada tipo té.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-forest-950/70 border border-gold-500/20">
+                            <div class="flex items-center justify-between mb-1">
+                                <h4 class="font-bold text-cream-50">Papayo & Chiroso</h4>
+                                <span class="text-[11px] text-gold-400 font-semibold">Especialidad</span>
+                            </div>
+                            <p class="text-xs text-cream-100/70">Variedades de alta puntuación con notas tropicales, miel y sedosidad única.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-forest-950/70 border border-gold-500/20">
+                            <div class="flex items-center justify-between mb-1">
+                                <h4 class="font-bold text-cream-50">Caturra & Castillo</h4>
+                                <span class="text-[11px] text-gold-400 font-semibold">Clásicos</span>
+                            </div>
+                            <p class="text-xs text-cream-100/70">Consistencia, gran rendimiento en trilla y perfil clásico colombiano balanceado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Procesos de Beneficio (5 cols) -->
+                <div class="lg:col-span-5 glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-gold-300 mb-6 flex items-center gap-2.5">
+                            <i data-lucide="droplets" class="w-6 h-6 text-gold-400"></i>
+                            <span>Procesos de Beneficio</span>
+                        </h3>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-forest-950/60 border border-gold-500/15">
+                                <span class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-300 flex items-center justify-center font-bold text-xs shrink-0">01</span>
+                                <div>
+                                    <h4 class="font-bold text-cream-50 text-sm sm:text-base">Lavado (Washed)</h4>
+                                    <p class="text-xs text-cream-100/75 mt-0.5">Taza limpia, brillante, con acidez definida que resalta la pureza del origen.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-forest-950/60 border border-gold-500/15">
+                                <span class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center font-bold text-xs shrink-0">02</span>
+                                <div>
+                                    <h4 class="font-bold text-cream-50 text-sm sm:text-base">Honey (Miel)</h4>
+                                    <p class="text-xs text-cream-100/75 mt-0.5">Secado con mucílago que aporta cuerpo cremoso y dulzor intenso a miel y frutas.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-forest-950/60 border border-gold-500/15">
+                                <span class="w-8 h-8 rounded-lg bg-rose-500/20 text-rose-300 flex items-center justify-center font-bold text-xs shrink-0">03</span>
+                                <div>
+                                    <h4 class="font-bold text-cream-50 text-sm sm:text-base">Natural</h4>
+                                    <p class="text-xs text-cream-100/75 mt-0.5">Secado completo en cereza; perfil exótico, vinoso y con notas a frutos maduros.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-gold-500/20 text-center">
+                        <a href="#conectar" onclick="selectTab('comprador')" class="text-sm font-semibold text-gold-400 hover:text-gold-300 inline-flex items-center gap-1.5">
+                            <span>Solicitar disponibilidad de lotes actuales</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. MÓDULO INTERACTIVO DE CONEXIÓN RÁPIDA A WHATSAPP ==================== -->
+    <section id="conectar" class="py-20 lg:py-28 bg-espresso-900 relative border-t border-gold-500/20">
+        <!-- Brillo ambiental -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(212,175,55,0.08)_0%,_transparent_70%)] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Encabezado -->
+            <div class="text-center mb-10">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold uppercase tracking-wider mb-3">
+                    <i data-lucide="zap" class="w-3.5 h-3.5"></i> Conexión Directa Sin Esperas
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50">
+                    Conecta ahora con <span class="text-gold-400">nuestro equipo</span>
+                </h2>
+                <p class="text-cream-100/75 text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+                    Selecciona tu perfil, completa los datos básicos y te llevaremos directo a nuestro WhatsApp oficial (<strong class="text-gold-300">+57 322 290 6343</strong>) con tu solicitud lista para atenderte de inmediato.
+                </p>
+            </div>
+
+            <!-- Contenedor Principal del Pre-Filtro -->
+            <div class="glass-card rounded-3xl p-6 sm:p-10 shadow-2xl border border-gold-500/35">
+                
+                <!-- Selector de Pestañas -->
+                <div class="grid grid-cols-2 gap-2 p-1.5 bg-forest-950/90 rounded-2xl border border-gold-500/25 mb-8">
+                    <button type="button" id="tab-caficultor" onclick="selectTab('caficultor')"
+                            class="py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all bg-gold-gradient text-forest-950 shadow-md">
+                        <i data-lucide="sprout" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+                        <span>Soy Caficultor</span>
+                    </button>
+                    <button type="button" id="tab-comprador" onclick="selectTab('comprador')"
+                            class="py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all text-cream-100/75 hover:text-gold-300">
+                        <i data-lucide="briefcase" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+                        <span>Soy Comprador / Inversionista</span>
+                    </button>
+                </div>
+
+                <!-- Mensaje de alerta / validación interno (sin usar alert()) -->
+                <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl bg-amber-500/15 border border-amber-400/50 text-amber-200 text-sm flex items-center gap-3">
+                    <i data-lucide="alert-circle" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                    <span id="form-feedback-text">Por favor completa los campos obligatorios.</span>
+                </div>
+
+                <!-- ==================== FORMULARIO A: CAFICULTOR ==================== -->
+                <form id="form-caficultor" onsubmit="enviarWhatsAppCaficultor(event)" class="space-y-5">
+                    <div class="bg-forest-950/60 border border-gold-500/20 rounded-xl p-4 text-xs sm:text-sm text-cream-100/85 flex items-start gap-3">
+                        <i data-lucide="info" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                        <p>Completa esta ficha rápida. Al enviarla, se abrirá WhatsApp con tus respuestas organizadas para que uno de nuestros compradores de café te llame de inmediato.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- 1. Nombre -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">1. ¿Cómo te llamas? *</label>
+                            <input type="text" id="caf_nombre" required placeholder="Ej. Carlos Andrés Gómez" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+
+                        <!-- 2. Nombre de la finca -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">2. ¿Cómo se llama tu finca? *</label>
+                            <input type="text" id="caf_finca" required placeholder="Ej. Finca El Mirador" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+                    </div>
+
+                    <!-- 3. Vereda, municipio y departamento -->
+                    <div>
+                        <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">3. Vereda, municipio y departamento *</label>
+                        <input type="text" id="caf_ubicacion" required placeholder="Ej. Vereda La Esperanza, Pitalito, Huila" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- 4. Cédula Cafetera -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">4. ¿Tienes cédula cafetera?</label>
+                            <select id="caf_cedula" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                                <option value="Sí">Sí, tengo cédula cafetera</option>
+                                <option value="No">No tengo por el momento</option>
+                            </select>
+                        </div>
+
+                        <!-- 5. SICA -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">5. ¿Tienes SICA?</label>
+                            <select id="caf_sica" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                                <option value="Sí (Envío foto por WhatsApp)">Sí (Envío foto al abrir WhatsApp)</option>
+                                <option value="No">No tengo SICA</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- 6. Variedades -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">6. ¿Qué variedades tienes? *</label>
+                            <input type="text" id="caf_variedades" required placeholder="Ej. Bourbon Rosado, Caturra, Castillo" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+
+                        <!-- 7. Altura -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">7. ¿A qué altura está tu finca? *</label>
+                            <input type="text" id="caf_altura" required placeholder="Ej. 1.800 m.s.n.m." class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- 8. Proceso -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">8. ¿Qué proceso haces?</label>
+                            <select id="caf_proceso" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                                <option value="Lavado">Lavado</option>
+                                <option value="Honey">Honey</option>
+                                <option value="Natural">Natural</option>
+                                <option value="Lavado / Honey / Natural (Varios)">Varios procesos</option>
+                            </select>
+                        </div>
+
+                        <!-- 9. Kilos disponibles y mes de cosecha -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">9. Kilos disponibles y mes de cosecha *</label>
+                            <input type="text" id="caf_kilos" required placeholder="Ej. 1.500 kg - Cosecha en Octubre" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+                    </div>
+
+                    <!-- 10. WhatsApp de contacto -->
+                    <div>
+                        <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">10. Tu número de WhatsApp para llamarte *</label>
+                        <input type="tel" id="caf_whatsapp" required placeholder="Ej. 310 456 7890" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                    </div>
+
+                    <button type="submit" class="w-full btn-gold py-4 px-6 rounded-xl font-bold text-base sm:text-lg flex items-center justify-center gap-3 shadow-xl mt-2">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                        <span>Enviar datos por WhatsApp</span>
+                    </button>
+                </form>
+
+                <!-- ==================== FORMULARIO B: COMPRADOR / INVERSIONISTA ==================== -->
+                <form id="form-comprador" onsubmit="enviarWhatsAppComprador(event)" class="hidden space-y-5">
+                    <div class="bg-forest-950/60 border border-gold-500/20 rounded-xl p-4 text-xs sm:text-sm text-cream-100/85 flex items-start gap-3">
+                        <i data-lucide="globe-2" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                        <p>Indícanos qué tipo de café verde o información buscas y te conectaremos directamente con nuestra mesa comercial en Bogotá.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">Tu Nombre y Empresa *</label>
+                            <input type="text" id="comp_nombre" required placeholder="Ej. Sofía Martínez - Roasters Co." class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">País y Ciudad de Destino *</label>
+                            <input type="text" id="comp_destino" required placeholder="Ej. Estados Unidos, Miami / España, Madrid" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">¿Qué deseas solicitar?</label>
+                            <select id="comp_interes" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                                <option value="1 - Ver lista de precios actualizada">1️⃣ Ver lista de precios</option>
+                                <option value="2 - Pedir muestras para catación">2️⃣ Pedir muestras para catación</option>
+                                <option value="3 - Información de variedades y lotes">3️⃣ Consultar lotes disponibles</option>
+                                <option value="4 - Hablar con un asesor / Inversión">4️⃣ Hablar con un asesor / Inversión</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">Variedades o Procesos de Interés</label>
+                            <input type="text" id="comp_variedades" placeholder="Ej. Bourbon Rosado Lavado, Excelso Huila..." class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-1.5">Volumen estimado o mensaje adicional (Opcional)</label>
+                        <input type="text" id="comp_volumen" placeholder="Ej. 1 contenedor / 20 sacos de 70kg / Microlotes" class="w-full px-4 py-3 rounded-xl custom-input text-sm">
+                    </div>
+
+                    <button type="submit" class="w-full btn-gold py-4 px-6 rounded-xl font-bold text-base sm:text-lg flex items-center justify-center gap-3 shadow-xl mt-2">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Conectar con Asesor Comercial en WhatsApp</span>
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. FOOTER CORPORATIVO ==================== -->
+    <footer class="bg-forest-950 border-t border-gold-500/20 pt-16 pb-12 text-cream-100/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-gold-500/15">
+                
+                <!-- Columna 1: Marca -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-gold-gradient flex items-center justify-center">
+                            <svg class="w-5 h-5 text-forest-950" viewBox="0 0 32 32" fill="currentColor">
+                                <path d="M16 3C9.5 3 5 8.8 5 16s4.5 13 11 13 11-5.8 11-13S22.5 3 16 3zm-1.2 22.8C10.5 24.8 8 20.8 8 16c0-4.4 2.1-8.2 5.9-9.5-1.4 3.3-1.2 6.8.5 9.7 1.6 2.8 1.8 6.2.4 9.6zm3.3.1c1.4-3.3 1.2-6.8-.5-9.7-1.6-2.8-1.8-6.2-.4-9.6 4.3 1 6.8 5 6.8 9.8 0 4.4-2.1 8.2-5.9 9.5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif font-bold text-lg text-gold-400 block leading-none">GOLDEN COFFEE</span>
+                            <span class="text-[10px] tracking-[0.28em] text-cream-100/70">EXPO S.A.S.</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-cream-100/70 leading-relaxed max-w-sm">
+                        Exportadores de café verde de Colombia. Conectamos la excelencia de nuestros caficultores con compradores mayoristas internacionales, sin intermediarios.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-serif font-bold text-gold-400 text-base mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#nosotros" class="hover:text-gold-300 transition-colors">Sobre GOLDEN COFFEE</a></li>
+                        <li><a href="#perfiles" class="hover:text-gold-300 transition-colors">Alianza con Caficultores</a></li>
+                        <li><a href="#perfiles" class="hover:text-gold-300 transition-colors">Compradores e Importadores</a></li>
+                        <li><a href="#catalogo" class="hover:text-gold-300 transition-colors">Variedades, Procesos y Orígenes</a></li>
+                        <li><a href="#conectar" class="hover:text-gold-300 transition-colors">Formulario de Conexión Rápida</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Contacto Directo -->
+                <div>
+                    <h4 class="font-serif font-bold text-gold-400 text-base mb-4">Contacto Oficial</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <span>Bogotá D.C., Colombia</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="compass" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <span>Acopio directo: Huila, Cauca, Antioquia y Nariño</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <a href="https://wa.me/573222906343" target="_blank" rel="noopener noreferrer" class="text-gold-300 font-semibold hover:underline">
+                                +57 322 290 6343
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-100/50">
+                <p>© 2026 GOLDEN COFFEE EXPO S.A.S. Todos los derechos reservados.</p>
+                <p>Café Verde de Origen Colombiano ☕🇨🇴</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN FLOTANTE PERMANENTE DE WHATSAPP ==================== -->
+    <div class="fixed bottom-5 right-5 z-50 flex items-center gap-3 group">
+        <!-- Tooltip -->
+        <div class="hidden sm:block bg-forest-950/95 text-cream-50 border border-gold-500/40 px-4 py-2 rounded-full text-xs font-semibold shadow-xl opacity-95 group-hover:scale-105 transition-transform">
+            ¿Hablamos por WhatsApp? ☕
+        </div>
+        
+        <!-- Botón Circular WhatsApp -->
+        <a href="https://wa.me/573222906343?text=Hola%20GOLDEN%20COFFEE%20EXPO%20S.A.S.%20%E2%98%95%2C%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." 
+           target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"
+           class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-2xl wa-pulse transition-transform hover:scale-110">
+            <svg class="w-7 h-7 sm:w-8 sm:h-8 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- ==================== SCRIPTS DE INTERACTIVIDAD ==================== -->
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+
+        // Número oficial de WhatsApp de GOLDEN COFFEE EXPO S.A.S.
+        const WHATSAPP_NUMBER = "573222906343";
+
+        // Toggle menú móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú móvil al hacer clic en un enlace
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Cambiar entre pestaña Caficultor y pestaña Comprador
+        function selectTab(tab) {
+            const tabCaf = document.getElementById('tab-caficultor');
+            const tabComp = document.getElementById('tab-comprador');
+            const formCaf = document.getElementById('form-caficultor');
+            const formComp = document.getElementById('form-comprador');
+            const feedback = document.getElementById('form-feedback');
+
+            feedback.classList.add('hidden');
+
+            if (tab === 'caficultor') {
+                tabCaf.className = "py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all bg-gold-gradient text-forest-950 shadow-md";
+                tabComp.className = "py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all text-cream-100/75 hover:text-gold-300";
+                formCaf.classList.remove('hidden');
+                formComp.classList.add('hidden');
+            } else {
+                tabComp.className = "py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all bg-gold-gradient text-forest-950 shadow-md";
+                tabCaf.className = "py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 transition-all text-cream-100/75 hover:text-gold-300";
+                formComp.classList.remove('hidden');
+                formCaf.classList.add('hidden');
+            }
+        }
+
+        // Generar mensaje estructurado para Caficultor (Compatible con el flujo 5 del Agente IA)
+        function enviarWhatsAppCaficultor(event) {
+            event.preventDefault();
+
+            const nombre = document.getElementById('caf_nombre').value.trim();
+            const finca = document.getElementById('caf_finca').value.trim();
+            const ubicacion = document.getElementById('caf_ubicacion').value.trim();
+            const cedula = document.getElementById('caf_cedula').value;
+            const sica = document.getElementById('caf_sica').value;
+            const variedades = document.getElementById('caf_variedades').value.trim();
+            const altura = document.getElementById('caf_altura').value.trim();
+            const proceso = document.getElementById('caf_proceso').value;
+            const kilos = document.getElementById('caf_kilos').value.trim();
+            const whatsapp = document.getElementById('caf_whatsapp').value.trim();
+
+            if (!nombre || !finca || !ubicacion || !variedades || !altura || !kilos || !whatsapp) {
+                mostrarFeedback("Por favor completa todos los campos marcados con * antes de enviar.");
+                return;
+            }
+
+            const mensaje = 
+`5 - Soy caficultor, quiero trabajar con GOLDEN COFFEE EXPO S.A.S. ☕🌱
+
+Aquí están mis datos de registro:
+1. Nombre: ${nombre}
+2. Finca: ${finca}
+3. Ubicación: ${ubicacion}
+4. Cédula cafetera: ${cedula}
+5. SICA: ${sica}
+6. Variedades: ${variedades}
+7. Altura: ${altura}
+8. Proceso: ${proceso}
+9. Disponibilidad y cosecha: ${kilos}
+10. WhatsApp: ${whatsapp}`;
+
+            abrirWhatsApp(mensaje);
+        }
+
+        // Generar mensaje estructurado para Comprador / Inversionista
+        function enviarWhatsAppComprador(event) {
+            event.preventDefault();
+
+            const nombre = document.getElementById('comp_nombre').value.trim();
+            const destino = document.getElementById('comp_destino').value.trim();
+            const interes = document.getElementById('comp_interes').value;
+            const variedades = document.getElementById('comp_variedades').value.trim() || "Por definir con asesor";
+            const volumen = document.getElementById('comp_volumen').value.trim() || "Por definir";
+
+            if (!nombre || !destino) {
+                mostrarFeedback("Por favor ingresa tu nombre/empresa y país o ciudad de destino.");
+                return;
+            }
+
+            const mensaje = 
+`Hola GOLDEN COFFEE EXPO S.A.S. ☕🌍, vengo de su página web.
+
+*Solicitud Comercial / Inversión:*
+• *Opción:* ${interes}
+• *Nombre / Empresa:* ${nombre}
+• *Destino:* ${destino}
+• *Variedades / Procesos:* ${variedades}
+• *Volumen estimado:* ${volumen}`;
+
+            abrirWhatsApp(mensaje);
+        }
+
+        function mostrarFeedback(texto) {
+            const feedback = document.getElementById('form-feedback');
+            const feedbackText = document.getElementById('form-feedback-text');
+            feedbackText.textContent = texto;
+            feedback.classList.remove('hidden');
+        }
+
+        function abrirWhatsApp(texto) {
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+    </script>
+</body>
+</html>
